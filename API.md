@@ -5,14 +5,23 @@ Támogatott adat reprezentációk:
 
 #### Modul: Auth (mod_auth)
 
+**Autentikáció**
 ```json
 {
   "module": "auth",
-  "method": "authenticate",
+  "method": "AUTHENTICATE",
   "data": {
     "username": "john_doe",
     "password": "secret"
   }
+}
+```
+
+**Info**
+```json
+{
+  "module": "auth",
+  "method": "INFO"
 }
 ```
 
