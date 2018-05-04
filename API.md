@@ -8,7 +8,7 @@ Támogatott adat reprezentációk:
 **Autentikáció**
 ```json
 {
-  "module": "auth",
+  "module": "AUTH",
   "method": "AUTHENTICATE",
   "data": {
     "username": "john_doe",
